@@ -1,4 +1,8 @@
 # Footprint
+
+https://ashh-008.github.io/ma1805-game-project/
+
+
 Snake, but the thing you collect is also the thing that can make you lose.
 
 You steer a data trail around the grid and collect free rewards, which make the trail longer.
