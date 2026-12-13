@@ -1,0 +1,16 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #101a3d;
+}
+
+body {
+  display: flex;
+  justify-content: center;   /* centre across the page */
+  align-items: center;       /* centre down the page */
+  min-height: 100vh;
+}
+
+canvas {
+  display: block;
+}
