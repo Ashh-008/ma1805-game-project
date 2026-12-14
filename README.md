@@ -1,6 +1,10 @@
 # Footprint
 
-https://ashh-008.github.io/ma1805-game-project/
+Candidate Number: 2710100
+
+Github Repository: https://github.com/Ashh-008/ma1805-game-project
+
+Hosted Website: https://ashh-008.github.io/ma1805-game-project/
 
 
 Snake, but the thing you collect is also the thing that can make you lose.
